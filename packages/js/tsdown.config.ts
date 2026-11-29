@@ -9,5 +9,5 @@ export default defineConfig({
   outExtensions: () => ({ js: '.js', dts: '.d.ts' }),
   clean: true,
   treeshake: true,
-  external: ['typescript', 'tinyglobby', 'ignore', 'picocolors'],
+  deps: { neverBundle: ['typescript', 'tinyglobby', 'ignore', 'picocolors'] },
 });

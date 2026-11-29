@@ -47,7 +47,7 @@ Changelog = "https://github.com/barad-side-hustle/commentless/releases"
 commentless = "commentless.cli:entry"
 
 [dependency-groups]
-dev = ["pytest>=8.3", "mypy>=1.13", "ruff>=0.8", "pyyaml>=6", "types-pyyaml>=6"]
+dev = ["pytest>=9.2", "mypy>=2.4", "ruff>=0.17", "pyyaml>=6.0.4", "types-pyyaml>=6.0.12"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/commentless"]
