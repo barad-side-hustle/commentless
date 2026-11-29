@@ -59,20 +59,20 @@
     "ci": "bun run lint && bun run typecheck && bun run test && bun run build && bun run selfcheck"
   },
   "dependencies": {
-    "ignore": "^7.0.5",
+    "ignore": "^7.0.17",
     "picocolors": "^1.1.1",
     "tinyglobby": "^0.2.15",
-    "typescript": "^5.9.2"
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.0",
-    "@types/node": "^24.9.1",
-    "@vitest/coverage-v8": "^3.2.4",
-    "eslint": "^9.39.0",
-    "globals": "^17.11.0",
-    "prettier": "^3.6.2",
-    "tsdown": "^0.22.14",
-    "typescript-eslint": "^8.46.0",
-    "vitest": "^3.2.4"
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "tsdown": "^0.23.7",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
